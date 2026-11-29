@@ -1,0 +1,10 @@
+# Example only. Copy to server/runtime/server.properties and review before use.
+motd=INFINITY NETWORK
+server-port=25565
+online-mode=true
+max-players=20
+difficulty=normal
+gamemode=survival
+level-name=INFINITY_WORLD
+enable-command-block=false
+white-list=true
