@@ -9,8 +9,14 @@ Construir uma rede Minecraft com suporte a Java e Bedrock, começando por uma in
 - **WORLD 01 — INFINITY WORLD:** continente gigantesco, sobrevivência com progressão, uma capital (INFINITY CITY) e várias cidades menores. Economia livre entre jogadores.
 - **WORLD 02 — SPACE WORLD:** mundo de exploração espacial expansível; o planejamento atual não inclui planetas.
 
+## Versões-alvo
+- **Java Edition:** compatibilidade planejada desde a 1.21.11 até a versão estável mais recente. O servidor principal usa a versão estável mais recente compatível com Paper.
+- **Bedrock Edition:** versão estável mais recente, conectando por GeyserMC + Floodgate.
+- **Base verificada em 29/11/2026:** Java 26.3 e Bedrock 26.60. Java 26.4 ainda está em pré-lançamento e não é a versão principal.
+
 ## Arquitetura inicial
 - **Servidor principal:** Paper (Java).
+- **Compatibilidade Java entre versões:** ViaVersion + ViaBackwards.
 - **Compatibilidade Bedrock:** GeyserMC + Floodgate, instalados como plugins Paper.
 - **Plugins:** `server/plugins/`
 - **Configurações:** `server/config/`
