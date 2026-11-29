@@ -1,0 +1,22 @@
+name: Check project structure
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Validate project files
+        run: |
+          test -f README.md
+          test -f server/README.md
+          test -d server/plugins
+          test -d server/mods
+          test -d server/resourcepacks
+          test -d server/config
+          test -d scripts
+          echo "INFINITY NETWORK project structure is valid."
